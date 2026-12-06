@@ -26,7 +26,8 @@ This repository contains Mixed-Integer Linear Programming (MILP) models built in
     *   *Scenario A:* Proves that under low grid tariffs, the algorithm correctly chooses not to build capital-intensive DERs (Cost: $54.00/day).
     *   *Scenario B:* Under high peak pricing, the algorithm independently selects to build a Solar array (cost-effective for daytime offsets) while rejecting the Battery (CAPEX too high for its limited operational savings), reducing the daily cost to $60.20.
  
-    *   ## Project 6: AI-Driven Data Center Workload Shifting (Week 6)
+    *   
+## Project 6: AI-Driven Data Center Workload Shifting (Week 6)
 *   **File:** `George_Ayensu_Week6_AI_Workload_Shifting.ipynb`
 *   **Description:** This advanced model demonstrates temporal load shifting for Data Centers. The MILP algorithm optimizes both cooling (RTES) and computing loads (AI workloads). It proves that by delaying non-urgent server tasks to off-peak hours ($0.08/kWh) and utilizing thermal storage, a data center can completely avoid running traditional chillers during peak daytime tariffs ($0.25/kWh).
 
