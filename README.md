@@ -1,4 +1,4 @@
-# Energy Optimization Models (MILP)
+# Algorithmic Energy Management: MILP Models for Data Centers, Critical Minerals, and Grid Resilience
 **Author:** George Ayensu, PE (Professional Electrical Engineer)
 
 This repository contains Mixed-Integer Linear Programming (MILP) models built in Python (Pyomo) to demonstrate algorithmic energy management for inflexible loads.
