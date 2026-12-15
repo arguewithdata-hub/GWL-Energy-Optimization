@@ -21,16 +21,18 @@ This repository contains Mixed-Integer Linear Programming (MILP) models built in
 
 ## Project 5: Microgrid Design & Dispatch Optimization (Week 5)
 *   **File:** `George_Ayensu_Week5_REopt_Microgrid.ipynb`
-*   **Description:** A capstone optimization model inspired by NREL's REopt platform. This MILP model uses **Binary Integer variables** to simultaneously solve the design problem (optimal sizing of Distributed Energy Resources) and the dispatch problem. 
+*   **Description:** A capstone optimization model inspired by NREL’s REopt platform. This MILP model uses **Binary Integer variables** to simultaneously solve the design problem (optimal sizing of Distributed Energy Resources) and the dispatch problem. 
 *   **Sensitivity Analysis Results:** 
     *   *Scenario A:* Proves that under low grid tariffs, the algorithm correctly chooses not to build capital-intensive DERs (Cost: $54.00/day).
     *   *Scenario B:* Under high peak pricing, the algorithm independently selects to build a Solar array (cost-effective for daytime offsets) while rejecting the Battery (CAPEX too high for its limited operational savings), reducing the daily cost to $60.20.
- 
+
 ## Project 6: AI-Driven Data Center Workload Shifting (Week 6)
 *   **File:** `George_Ayensu_Week6_AI_Workload_Shifting.ipynb`
-*   **Description:** This advanced model demonstrates temporal load shifting for Data Centers. The MILP algorithm optimizes both cooling (RTES) and computing loads (AI workloads). It proves that by delaying non-urgent server tasks to off-peak hours ($0.08/kWh) and utilizing thermal storage, a data center can completely avoid running traditional chillers during peak daytime tariffs ($0.25/kWh).
+*   **Description:** Demonstrates temporal load shifting for Data Centers. The MILP algorithm optimizes both cooling (RTES) and computing loads (AI workloads). It proves that by delaying non-urgent server tasks to off-peak hours ($0.08/kWh) and utilizing thermal storage, a data center can completely avoid running traditional chillers during peak daytime tariffs ($0.25/kWh).
 
----
+## Project 7: SLA-Constrained & Carbon-Aware AI Data Center Optimization (Week 7)
+*   **File:** `George_Ayensu_Week7_SLA_Carbon_AI_DataCenter.ipynb`
+*   **Description:** Advanced expansion of Project 6 introducing Service Level Agreement (SLA) deadlines, grid carbon intensity pricing, and thermal energy storage (RTES). The MILP co-optimizes urgent vs. Batch AI workloads, ensuring all flexible batch training is completed before the Hour 18 SLA deadline while minimizing total energy and carbon tax costs. Results show the RTES system eliminates daytime grid cooling demand and reduces the daily cost to $637.67.
 
 ## Data Source & Assumptions
 The empirical parameters used in the Water Utility models (capacity, energy intensity, storage limits) were derived from real-time SCADA readings, nameplate data, and operational audits conducted at the Ghana Water Limited (GWL) Weija Head Works. 
@@ -39,4 +41,4 @@ The empirical parameters used in the Water Utility models (capacity, energy inte
 *   **New Plant:** 3 × 1000 kW motors (3.3 kV), capacity 2250 m³/hr, calculated energy intensity 0.398 kWh/m³.
 *   **Storage:** 5 clear wells, total capacity ~22,730 m³.
 
-*Note: Due to corporate confidentiality policies, raw SCADA data is not published. The code utilizes the mathematically derived parameters from the plant data to simulate the optimization scenarios. The Data Center models (Weeks 2 & 3), Critical Minerals model (Week 4), and Microgrid model (Week 5) utilize standard industry benchmarks for loads and storage efficiencies to demonstrate mathematical transferability.*
+*Note: Due to corporate confidentiality policies, raw SCADA data is not published. The code utilizes the mathematically derived parameters from the plant data to simulate the optimization scenarios. The Data Center models (Weeks 2, 3, 6, 7), Critical Minerals model (Week 4), and Microgrid model (Week 5) utilize standard industry benchmarks for loads and storage efficiencies to demonstrate mathematical transferability.*
